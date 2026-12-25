@@ -1,3 +1,1 @@
-# 本项目除GUI部分仅依赖Python标准库
-# Python >= 3.10 (使用了 X | Y 类型注解语法)
-PyQt5
+PyQt6>=6.5

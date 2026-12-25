@@ -9,25 +9,37 @@ dist/
 build/
 .eggs/
 
-# 虚拟环境
+# Virtual environments
 venv/
 .venv/
 env/
 
-# 临时数据库文件 (敏感)
-temp_ehviewer.db
+# Local config & runtime outputs
+config.json
+db_backups/
+ehviewer_archive_manifest.jsonl
+.eh_staging_*/
+
+# Local databases & backups (sensitive)
+*.db
+*.db-wal
+*.db-shm
 ehviewer_backup_*.db
 temp_manga_*/
+_pull_tmp_*/
 
-# IDE
+# Local archive/staging dirs
+archive/*
+!archive/.gitkeep
+transfer_staging/
+wifi_export/
+received_manga/
+
+# IDE & OS
 .idea/
 .vscode/
 *.swp
 *.swo
-
-# macOS
 .DS_Store
-
-# Windows
 Thumbs.db
 desktop.ini
